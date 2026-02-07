@@ -1,0 +1,11 @@
+streamlit>=1.33
+pandas>=2.0
+numpy>=1.24
+
+streamlit-aggrid>=1.0.5
+
+reportlab>=4.0
+
+requests>=2.31
+
+holidays>=0.44
